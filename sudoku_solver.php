@@ -56,7 +56,7 @@ function sudoku_solver($taille, $fichier)
 
 
             }
-            echo 'valeur interdite' + PHP_EOL;
+            echo 'valeur interdite' . PHP_EOL;
             print_r($vic);
         }
 
