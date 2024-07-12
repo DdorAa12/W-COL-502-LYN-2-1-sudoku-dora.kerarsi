@@ -12,7 +12,6 @@ function sudoku_solver($taille, $fichier)
         $map[] = str_split(trim($line));
         $lgt = count(str_split(trim($line)));
     }
-    
     // $slicemap = [];
     // foreach (array_slice($map, 0, 3) as $kl => $ligne) {
 
@@ -41,8 +40,10 @@ function sudoku_solver($taille, $fichier)
     foreach ($map as $ligne) {
         $vil = [];
 
+
         foreach ($ligne as $key => $v) {
             $vic = [];
+
             if (is_numeric($v)) {
                 array_push($vil, $v);
             }
@@ -56,9 +57,13 @@ function sudoku_solver($taille, $fichier)
 
 
             }
-            echo 'valeur interdite' . PHP_EOL;
+            echo 'valeur interdite colonne ' . PHP_EOL;
             print_r($vic);
         }
+
+
+        echo 'valeur interdite ligne' . PHP_EOL;
+        print_r($vil);
 
     }
 }
